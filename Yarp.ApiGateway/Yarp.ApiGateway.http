@@ -1,0 +1,14 @@
+@BaseUrl = http://localhost:5070
+
+### Login API
+GET {{BaseUrl}}/api/customer/login?role=admin
+Accept: application/json
+
+> {% 
+    client.global.set("token", response.body);
+%}
+
+### Order API
+GET {{BaseUrl}}/api/order
+Accept: application/json
+Authorization: Bearer {{token}}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "OwfMJVUnOQgHYjHm7JbRB/tqU0q+HxPc+9DqwMC3OUI=",
+  "Source": "Yarp.CustomerApi",
+  "BasePath": "_content/Yarp.CustomerApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

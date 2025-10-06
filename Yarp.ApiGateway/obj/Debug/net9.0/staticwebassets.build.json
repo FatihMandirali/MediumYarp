@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "KVDBi6xaIztB9sqsfWKIYnpwoF0kiPYarXIOymzjZc4=",
+  "Source": "Yarp.ApiGateway",
+  "BasePath": "_content/Yarp.ApiGateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,6 @@
+@Yarp.CustomerApi_HostAddress = http://localhost:5203
+
+GET {{Yarp.CustomerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
